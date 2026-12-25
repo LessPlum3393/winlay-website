@@ -3,185 +3,300 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Privacy Policy - Winlay</title>
+    <title>Privacy Policy &amp; Terms - Winlay</title>
     <style>
         :root {
-            --bg-color: #0c0e14;
-            --card-bg: #141824;
-            --text-primary: #f1f5f9;
-            --text-secondary: #94a3b8;
-            --accent: #3b82f6;
-            --accent-glow: rgba(59, 130, 246, 0.15);
-            --border: rgba(255, 255, 255, 0.08);
-            --border-hover: rgba(255, 255, 255, 0.16);
+            color-scheme: dark light;
+            --canvas: #090a0e;
+            --surface: #11141c;
+            --card: #141720;
+            --border: #252a36;
+            --divider-card: #222733;
+            --divider-section: #1e222d;
+            --text-primary: #ffffff;
+            --text-body: #b0bac7;
+            --text-secondary: #8e9aa8;
+            --text-category: #768296;
+            --icon-muted: #94a3b8;
         }
+
+        @media (prefers-color-scheme: light) {
+            :root {
+                --canvas: #f8fafc;
+                --surface: #ffffff;
+                --card: #f8fafc;
+                --border: #e2e8f0;
+                --divider-card: #e2e8f0;
+                --divider-section: #e2e8f0;
+                --text-primary: #0f172a;
+                --text-body: #334155;
+                --text-secondary: #52627a;
+                --text-category: #52627a;
+                --icon-muted: #52627a;
+            }
+        }
+
         * {
             box-sizing: border-box;
             margin: 0;
             padding: 0;
         }
+
         body {
             font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-            background-color: var(--bg-color);
+            background-color: var(--canvas);
             color: var(--text-primary);
-            line-height: 1.65;
-            padding: 40px 20px;
+            line-height: 1.55;
+            padding: 28px 16px 40px;
+            -webkit-font-smoothing: antialiased;
         }
-        .container {
-            max-width: 860px;
+
+        .sheet {
+            max-width: 680px;
             margin: 0 auto;
-            background: var(--card-bg);
+            background-color: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 24px;
+            overflow: hidden;
+        }
+
+        .sheet-header {
+            padding: 24px 24px 18px;
+            border-bottom: 1px solid var(--divider-card);
+        }
+
+        .sheet-header h1 {
+            font-size: 1.375rem;
+            font-weight: 600;
+            letter-spacing: -0.015em;
+            color: var(--text-primary);
+        }
+
+        .meta {
+            margin-top: 4px;
+            font-size: 0.84rem;
+            color: var(--text-secondary);
+        }
+
+        .sheet-body {
+            padding: 20px 24px 28px;
+        }
+
+        .intro {
+            font-size: 0.92rem;
+            color: var(--text-body);
+            margin-bottom: 20px;
+        }
+
+        .intro strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        .glance-card {
+            background-color: var(--card);
             border: 1px solid var(--border);
             border-radius: 16px;
-            padding: 48px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            overflow: hidden;
+            margin-bottom: 26px;
         }
-        @media (max-width: 640px) {
-            .container {
-                padding: 24px;
-            }
-        }
-        .header {
-            border-bottom: 1px solid var(--border);
-            padding-bottom: 24px;
-            margin-bottom: 32px;
-        }
-        .badge {
-            display: inline-block;
-            background: var(--accent-glow);
-            color: var(--accent);
-            border: 1px solid rgba(59, 130, 246, 0.3);
-            border-radius: 9999px;
-            padding: 4px 12px;
-            font-size: 0.8rem;
-            font-weight: 600;
-            letter-spacing: 0.05em;
-            text-transform: uppercase;
-            margin-bottom: 12px;
-        }
-        h1 {
-            font-size: 2.25rem;
-            font-weight: 800;
-            letter-spacing: -0.02em;
-            color: #ffffff;
-            margin-bottom: 8px;
-        }
-        .effective-date {
-            font-size: 0.9rem;
-            color: var(--text-secondary);
-        }
-        h2 {
-            font-size: 1.35rem;
+
+        .glance-label {
+            padding: 14px 18px 8px;
+            font-size: 0.72rem;
             font-weight: 700;
-            color: #ffffff;
-            margin-top: 36px;
-            margin-bottom: 14px;
-            letter-spacing: -0.01em;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--text-category);
+        }
+
+        .glance-list {
+            list-style: none;
+        }
+
+        .glance-item {
             display: flex;
             align-items: center;
-            gap: 10px;
+            gap: 14px;
+            padding: 12px 18px;
+            border-top: 1px solid var(--divider-card);
         }
-        h2::before {
-            content: "";
-            display: inline-block;
-            width: 4px;
-            height: 1.1em;
-            background: var(--accent);
-            border-radius: 2px;
+
+        .glance-item:first-child {
+            border-top: 0;
         }
-        p {
-            color: var(--text-secondary);
-            margin-bottom: 16px;
-            font-size: 1rem;
+
+        .glance-icon {
+            flex: 0 0 auto;
+            width: 20px;
+            height: 20px;
+            color: var(--icon-muted);
         }
-        ul {
-            list-style: none;
-            margin-bottom: 18px;
-            padding-left: 0;
-        }
-        li {
-            position: relative;
-            padding-left: 24px;
-            margin-bottom: 10px;
-            color: var(--text-secondary);
-        }
-        li::before {
-            content: "•";
-            position: absolute;
-            left: 8px;
-            color: var(--accent);
-            font-weight: bold;
-        }
-        strong {
+
+        .glance-title {
+            font-size: 0.94rem;
+            font-weight: 600;
             color: var(--text-primary);
+            line-height: 1.35;
         }
-        .notice-card {
-            background: rgba(59, 130, 246, 0.06);
-            border: 1px solid rgba(59, 130, 246, 0.2);
-            border-radius: 12px;
-            padding: 18px 22px;
-            margin: 24px 0;
-        }
-        .notice-card p {
-            margin-bottom: 0;
-            color: #bfdbfe;
-            font-size: 0.95rem;
-        }
-        a {
-            color: var(--accent);
-            text-decoration: none;
-            transition: text-decoration 0.2s;
-        }
-        a:hover {
-            text-decoration: underline;
-        }
-        .footer {
-            margin-top: 48px;
-            padding-top: 24px;
-            border-top: 1px solid var(--border);
-            text-align: center;
-            font-size: 0.85rem;
+
+        .glance-subtitle {
+            margin-top: 2px;
+            font-size: 0.84rem;
             color: var(--text-secondary);
+            line-height: 1.4;
+        }
+
+        .policy-section {
+            padding-top: 18px;
+            margin-top: 18px;
+            border-top: 1px solid var(--divider-section);
+        }
+
+        .policy-section.first {
+            padding-top: 0;
+            margin-top: 0;
+            border-top: 0;
+        }
+
+        .policy-section h2 {
+            font-size: 0.98rem;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-bottom: 6px;
+            letter-spacing: -0.005em;
+        }
+
+        .policy-section p {
+            font-size: 0.9rem;
+            line-height: 1.62;
+            color: var(--text-body);
+            overflow-wrap: break-word;
+        }
+
+        .sheet-footer {
+            padding: 16px 24px;
+            border-top: 1px solid var(--divider-card);
+            text-align: center;
+            font-size: 0.82rem;
+            color: var(--text-secondary);
+        }
+
+        @media (max-width: 600px) {
+            body {
+                padding: 12px 10px 24px;
+            }
+
+            .sheet {
+                border-radius: 20px;
+            }
+
+            .sheet-header {
+                padding: 20px 18px 16px;
+            }
+
+            .sheet-body {
+                padding: 18px 18px 24px;
+            }
+
+            .glance-label {
+                padding: 13px 16px 6px;
+            }
+
+            .glance-item {
+                padding: 11px 16px;
+            }
+
+            .sheet-footer {
+                padding: 14px 18px;
+            }
         }
     </style>
 </head>
 <body>
-    <div class="container">
-        <div class="header">
-            <span class="badge">Official Policy</span>
+    <main class="sheet">
+        <header class="sheet-header">
             <h1>Privacy Policy</h1>
-            <div class="effective-date">Last Updated: October 24, 2026 • Version 1.0.8</div>
+            <p class="meta">v2.0.0 &middot; Updated December 25, 2026</p>
+        </header>
+
+        <div class="sheet-body">
+            <p class="intro">This Privacy Policy and Terms of Use document describes how <strong>Winlay</strong> (&quot;we&quot;, &quot;us&quot;, or &quot;our&quot;) protects your privacy, handles application configuration, and defines usage terms for the Winlay Android application.</p>
+
+            <section class="glance-card" aria-labelledby="glance-heading">
+                <h2 id="glance-heading" class="glance-label">At a Glance</h2>
+                <ul class="glance-list">
+                    <li class="glance-item">
+                        <svg class="glance-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                        <div>
+                            <div class="glance-title">No account or personal data</div>
+                            <div class="glance-subtitle">No sign-in, GPS, ad IDs, or tracking</div>
+                        </div>
+                    </li>
+                    <li class="glance-item">
+                        <svg class="glance-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="7" y="2" width="12" height="20" rx="2"/>
+                            <rect x="3" y="10" width="7" height="6" rx="1"/>
+                            <path d="M5 10V8a1.5 1.5 0 0 1 3 0v2"/>
+                        </svg>
+                        <div>
+                            <div class="glance-title">Stored locally on device</div>
+                            <div class="glance-subtitle">Theme and search stay in app sandbox</div>
+                        </div>
+                    </li>
+                    <li class="glance-item">
+                        <svg class="glance-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M17.5 19H9a5 5 0 1 1 .5-9.98A6 6 0 0 1 20 12.5 3.5 3.5 0 0 1 17.5 19z"/>
+                        </svg>
+                        <div>
+                            <div class="glance-title">Anonymous Firebase sync</div>
+                            <div class="glance-subtitle">HTTPS catalog updates and remote config</div>
+                        </div>
+                    </li>
+                </ul>
+            </section>
+
+            <section class="policy-section first">
+                <h2>1. Core Privacy Guarantee</h2>
+                <p>Winlay is built with a strict privacy-first architecture. We do NOT collect personal identification information, track your GPS location, access private device files, or sell data to advertisers. No user account, registration, or sign-in is required to use the application.</p>
+            </section>
+
+            <section class="policy-section">
+                <h2>2. Local Device Preferences</h2>
+                <p>Your personal app configuration (such as your theme mode selection across Dark, AMOLED, Light, or System, your Support developer link preference, your recent search queries, and onboarding completion state) is stored exclusively within your device's private local sandbox using Android SharedPreferences. Winlay never uploads these preferences to external analytics or tracking services. If Android's own device backup is switched on, your operating system may include your settings file in your device backup, while per-device quota guard state stays excluded from cloud backup.</p>
+            </section>
+
+            <section class="policy-section">
+                <h2>3. Online Services &amp; Catalog Synchronization</h2>
+                <p>Winlay connects to Google Firebase (Cloud Firestore and Firebase Remote Config) over encrypted HTTPS/TLS to deliver operating system catalog entries and configuration. When you open a download link, Winlay launches the URL in your default web browser, logs one anonymous item identifier event to Firebase Analytics, and increments a public aggregate download counter in Cloud Firestore (with no user identifier attached). To detect offline or no-internet networks, Winlay checks Android network state and, when a connection is unvalidated or when you tap Retry, performs a brief TCP reachability check to public DNS (1.1.1.1 or 8.8.8.8 on port 53) without sending any personal data. Winlay strips advertising identifier permissions (AD_ID and AdServices), does not collect hardware identifiers, contact details, or location, and builds no advertising profile.</p>
+            </section>
+
+            <section class="policy-section">
+                <h2>4. External Links, Mirrors &amp; Third-Party Content</h2>
+                <p>Download links, video previews, creator profiles, community Discord links, and software distribution mirrors open in your default external web browser or media apps. When Support developer is enabled (on by default), catalog download links may open through third-party shortened links to help support development; you can disable this anytime during setup or in Settings to open direct links instead. Your interactions with third-party websites, link shorteners, and mirrors are governed by their respective privacy policies and terms. Operating system names, trademarks, and external files remain the property of their respective copyright holders.</p>
+            </section>
+
+            <section class="policy-section">
+                <h2>5. Children's Privacy</h2>
+                <p>Winlay is not directed to individuals under the age of 13. We do not knowingly collect personal information from children.</p>
+            </section>
+
+            <section class="policy-section">
+                <h2>6. Security &amp; Data Retention</h2>
+                <p>Because all preferences and local catalog caches reside strictly within your local application sandbox, uninstalling Winlay or clearing application storage through Android System Settings immediately removes all stored local data.</p>
+            </section>
+
+            <section class="policy-section">
+                <h2>7. Terms of Use &amp; Software Disclaimer</h2>
+                <p>Winlay is provided &quot;as is&quot; without warranties of any kind, express or implied, regarding mirror uptime, external file availability, or external file compatibility. By using Winlay, you agree to use the catalog responsibly and in compliance with applicable software licenses and local laws.</p>
+            </section>
         </div>
 
-        <p>This Privacy Policy describes how <strong>Winlay</strong> ("we", "us", or "our") protects your privacy and handles data when you use the Winlay mobile application.</p>
-
-        <h2>1. Core Privacy Guarantee</h2>
-        <p>Winlay is built with a strict privacy-first architecture. We do NOT collect personal identification information, track your GPS location, access private device files, or sell data to advertisers. No user account, registration, or sign-in is required to use the application.</p>
-
-        <h2>2. Local Device Preferences</h2>
-        <p>Your personal app configuration (such as dark or AMOLED theme mode, custom UI color accent, and mobile or console interface layout) is stored exclusively within your device's private local sandbox using Android DataStore. This data never leaves your device.</p>
-
-        <h2>3. Online Services & Catalog Synchronization</h2>
-        <p>Winlay connects to Google Firebase via encrypted HTTPS/TLS solely to provide up-to-date operating system catalog entries. We do not transmit device identifiers (IMEI/Android ID) or usage telemetry profiles.</p>
-
-        <h2>4. Companion Apps & Package Visibility</h2>
-        <p>On handheld console mode, Winlay queries your device locally to detect whether companion emulators (such as Termux, Redbox PC Emulator, or Winlator) are installed so you can launch them with one tap. This check happens entirely offline on the client device without sending installed app lists anywhere.</p>
-
-        <h2>5. Official Updates</h2>
-        <p>Winlay distributes official application updates through the Google Play Store. When you check for updates, Winlay directs you to the official Google Play Store listing. The app does not download or silently install APK updates in the background.</p>
-
-        <h2>6. External Links & Mirrors</h2>
-        <p>External links (such as official tutorial channels, developer profiles, community Discord servers, and official software distributor mirrors) are opened using your default external web browser or apps. Your interactions with third-party sites are governed by their respective privacy terms.</p>
-
-        <h2>7. Children's Privacy</h2>
-        <p>Winlay is not directed to individuals under the age of 13. We do not knowingly collect personal information from children.</p>
-
-        <h2>8. Security & Data Retention</h2>
-        <p>Because all preferences and cache reside strictly in the local application sandbox, uninstalling the app or clearing application storage through Android Settings immediately removes all stored configuration data.</p>
-
-        <div class="footer">
-            &copy; 2026 Winlay. All rights reserved. • Google Play Compliant
-        </div>
-    </div>
+        <footer class="sheet-footer">
+            &copy; 2026 Winlay. All rights reserved. &middot; Official Android Application Policy
+        </footer>
+    </main>
 </body>
 </html>
